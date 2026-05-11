@@ -1,0 +1,163 @@
+/* ============================================================
+   PRIMITIVES — 멜론 디자인 시스템 원시 색상 팔레트
+   출처: Figma > 멜론 디자인 시스템 > Variables
+   ============================================================ */
+:root {
+  /* Primary (Brand Green) */
+  --primary-50: #e5fdf2;
+  --primary-100: #ccfae5;
+  --primary-200: #99f2ba;
+  --primary-300: #66e690;
+  --primary-400: #33d966;
+  --primary-500: #00cd3c;
+  --primary-600: #009930;
+  --primary-700: #007a26;
+  --primary-800: #005c1c;
+  --primary-900: #003d12;
+
+  /* Grey */
+  --grey-50: #f9f9f9;
+  --grey-100: #f2f2f2;
+  --grey-200: #dddddd;
+  --grey-300: #bbbbbb;
+  --grey-400: #999999;
+  --grey-500: #888888;
+  --grey-600: #666666;
+  --grey-700: #505050;
+  --grey-800: #333333;
+  --grey-900: #1a1a1a;
+
+  /* Red */
+  --red-50: #fff5f5;
+  --red-100: #ffeaeb;
+  --red-200: #ffd5d6;
+  --red-300: #ffbfc1;
+  --red-400: #ffa8ab;
+  --red-500: #ff9295;
+  --red-600: #d94c5e;
+  --red-700: #aa2535;
+  --red-800: #801020;
+  --red-900: #4d0008;
+
+  /* Green */
+  --green-50: #f3f9e9;
+  --green-100: #e2efc7;
+  --green-200: #c4e090;
+  --green-300: #add464;
+  --green-400: #9cca42;
+  --green-500: #8ac121;
+  --green-600: #6e9a1a;
+  --green-700: #537414;
+  --green-800: #374d0d;
+  --green-900: #1c2707;
+
+  /* Blue */
+  --blue-50: #e6f7ff;
+  --blue-100: #ccf0ff;
+  --blue-200: #99e6f2;
+  --blue-300: #66c9e8;
+  --blue-400: #33b5e5;
+  --blue-500: #00a1f1;
+  --blue-600: #0078d7;
+  --blue-700: #0058b3;
+  --blue-800: #003a6b;
+  --blue-900: #001a33;
+
+  /* Yellow */
+  --yellow-50: #fff7d6;
+  --yellow-100: #ffe7b8;
+  --yellow-200: #fde9a8;
+  --yellow-300: #fbe88b;
+  --yellow-400: #f7d96b;
+  --yellow-500: #f2c94c;
+  --yellow-600: #d97700;
+  --yellow-700: #a65a00;
+  --yellow-800: #6b4a00;
+  --yellow-900: #3a2a00;
+
+  /* White (opacity scale) */
+  --white-10: #ffffff1a;
+  --white-20: #ffffff33;
+  --white-30: #ffffff4d;
+  --white-40: #ffffff66;
+  --white-50: #ffffff80;
+  --white-60: #ffffff99;
+  --white-70: #ffffffb2;
+  --white-80: #ffffffcc;
+  --white-90: #ffffffe5;
+  --white-100: #ffffff;
+
+  /* Black (opacity scale) */
+  --black-10: #0000001a;
+  --black-20: #00000033;
+  --black-30: #0000004d;
+  --black-40: #00000066;
+  --black-50: #00000080;
+  --black-60: #00000099;
+  --black-70: #000000b2;
+  --black-80: #000000cc;
+  --black-90: #000000e5;
+  --black-100: #000000;
+
+  /* General */
+  --general-900: #131927;
+}
+
+/* ============================================================
+   SEMANTICS — Primitive 참조 기반 의미 토큰
+   ============================================================ */
+:root {
+  /* Surface */
+  --surface-white: var(--white-100);
+  --surface-light-grey: var(--grey-50);
+  --surface-grey: var(--grey-100);
+  --surface-accent: var(--primary-500);
+  --surface-secondary: var(--green-500);
+  --surface-active: var(--primary-600);
+  --surface-pressed: var(--primary-700);
+  --surface-black: var(--black-100);
+
+  /* Text */
+  --text-primary-black: var(--black-100);
+  --text-primary-white: var(--white-100);
+  --text-secondary-dark-grey: var(--grey-700);
+  --text-grey: var(--grey-600);
+  --text-light-grey: var(--grey-300);
+  --text-disabled: var(--grey-400);
+  --text-accent: var(--primary-500);
+  --text-success: var(--primary-500);
+  --text-info: var(--blue-500);
+  --text-text-info: var(--blue-600);
+  --text-warning: var(--yellow-500);
+  --text-error: var(--red-500);
+  --text-secondary: var(--green-500);
+  --text-secondary-white: var(--white-20);
+  --text-color-primary-black: var(--general-900);
+
+  /* Icon */
+  --icon-white: var(--white-100);
+  --icon-black: var(--black-100);
+  --icon-accent: var(--primary-500);
+  --icon-grey: var(--grey-600);
+  --icon-light-grey: var(--grey-300);
+  --icon-disabled: var(--grey-400);
+  --icon-success: var(--primary-500);
+  --icon-info: var(--blue-500);
+  --icon-warning: var(--yellow-500);
+  --icon-error: var(--red-500);
+  --icon-secondary: var(--green-500);
+
+  /* Border */
+  --border-default: var(--grey-200);
+  --border-divider: var(--grey-100);
+  --border-accent: var(--primary-500);
+  --border-focused: var(--primary-800);
+  --border-secondary: var(--green-500);
+  --border-grey: var(--grey-600);
+  --border-disabled: var(--grey-400);
+
+  /* Shadow */
+  --shadow-small: 0px 2px 4px 0px #0000000d;
+  --shadow-medium: 0px 4px 12px 0px #00000014;
+  --shadow-large: 0px 8px 24px 0px #0000001f;
+}
